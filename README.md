@@ -1,8 +1,10 @@
+*This project has been created as part of the 42 curriculum by bkaras-g.*
+
 # 42-philosophers
 
 A multithreaded simulation of the classic Dining Philosophers problem, implemented in C using POSIX threads and mutexes.
 
-## 📖 Project Description
+## 📖 Description
 
 This project is an implementation of the famous **Dining Philosophers Problem**, a classic synchronization problem in computer science. The simulation demonstrates how to handle concurrent processes, avoid deadlocks, and prevent race conditions using threads and mutexes. 
 
@@ -23,19 +25,7 @@ The challenge is to ensure:
 - Handles edge case of a single philosopher
 - Thread-safe message printing
 
-## 📋 Useful Resources
-
-A bit of theory about threads and mutexes (quite important to understand what's at stake):
-- [Nice Notion article](https://medium.com/@jalal92/the-dining-philosophers-7157cc05315) of Youtuber and ex-42 Oceano
-- Chapters 29 and 30 of the excellent book [The Linux Programming Interface](https://maktabkhooneh.org/mag/wp-content/uploads/2022/02/The-Linux-Programming-Interface-Michael-Kerrisk.pdf) (from page 617)
-
-A [video of Oceano](https://www.youtube.com/watch?v=zOpzGHwJ3MU) where he codes the simulation (do NOT watch if you want to give it a try yourself first)
-
-Your favorite AI LLM, but works even better with a real human!! Trust me, you will remember better what you've learned if you talked to somebody than to some AI
-
-Do not hesitate to contact me if you have any questions on this project :) 
-
-## 🛠️ Building
+## 🛠️ Instructions
 
 The project uses a Makefile for compilation.  Simply run: 
 
@@ -52,13 +42,13 @@ This will compile the project and create a `philo` executable.
 - `make fclean` - Remove object files and executable
 - `make re` - Recompile the project from scratch
 
-## 📋 Usage
+### Usage
 
 ```bash
 ./philo number_of_philosophers time_to_die time_to_eat time_to_sleep [number_of_times_each_philosopher_must_eat]
 ```
 
-### Arguments
+#### Arguments
 
 1. **number_of_philosophers**: The number of philosophers (and forks)
 2. **time_to_die**: Time in milliseconds before a philosopher dies from starvation
@@ -66,7 +56,7 @@ This will compile the project and create a `philo` executable.
 4. **time_to_sleep**: Time in milliseconds a philosopher spends sleeping
 5. **[number_of_times_each_philosopher_must_eat]**: (Optional) Number of meals each philosopher must eat before simulation ends
 
-### Examples
+#### Examples
 
 ```bash
 # 5 philosophers, dies after 800ms, eats for 200ms, sleeps for 200ms
@@ -136,9 +126,26 @@ This will compile the project and create a `philo` executable.
 ./philo 1 800 200 200
 ```
 
+## 📚 Resources
+
+A bit of theory about threads and mutexes (quite important to understand what's at stake):
+- [Nice Notion article](https://medium.com/@jalal92/the-dining-philosophers-7157cc05315) of Youtuber and ex-42 Oceano
+- Chapters 29 and 30 of the excellent book [The Linux Programming Interface](https://man7.org/tlpi/) (from page 617)
+
+A [video of Oceano](https://www.youtube.com/watch?v=zOpzGHwJ3MU) where he codes the simulation (do NOT watch if you want to give it a try yourself first)
+
+Your favorite AI LLM, but works even better with a real human!! Trust me, you will remember better what you've learned if you talked to somebody than to some AI
+
+Do not hesitate to contact me if you have any questions on this project :)
+
+### How AI was used
+
+- AI was used as a teaching assistant. Apart from some rare boilerplate, the code was not generated with AI.
+- The format of this README was updated with Claude (Anthropic) to follow the 42 README requirements.
+
 ## 👤 Author
 
-**bkaras-g** - [Karanini](https://github.com/Karanini)
+**bkaras-g** - [Komorebi-32](https://github.com/Komorebi-32)
 
 ## 📜 License
 
