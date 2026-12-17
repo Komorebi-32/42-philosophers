@@ -140,9 +140,8 @@ Do not hesitate to contact me if you have any questions on this project :)
 
 ### How AI was used
 
-The format of this README was updated with Claude (Anthropic) to follow the 42 README requirements.
-
-<!-- TODO (bkaras-g): the 42 subject asks how AI was used, for which tasks and which parts. Complete this section before merging. -->
+- AI was used as a teaching assistant. Apart from some rare boilerplate, the code was not generated with AI.
+- The format of this README was updated with Claude (Anthropic) to follow the 42 README requirements.
 
 ## 👤 Author
 
